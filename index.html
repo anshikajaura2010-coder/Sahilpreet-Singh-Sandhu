@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Sahilpreet</title>
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #fff5f8, #ffe6ee);
+  font-family: 'Georgia', serif;
+  text-align: center;
+  color: #5e2a3b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  padding: 20px;
+  overflow: hidden;
+  animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h1 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+p {
+  max-width: 500px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 28px;
+  background: #ffb6c1;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff8fab;
+}
+
+#hidden {
+  display: none;
+  margin-top: 40px;
+  font-size: 1.1rem;
+}
+
+.footer {
+  position: absolute;
+  bottom: 15px;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+/* Floating hearts */
+.heart {
+  position: absolute;
+  color: #ff8fab;
+  font-size: 20px;
+  animation: float 6s infinite ease-in;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 0; }
+  50% { opacity: 0.8; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Sahilpreet Singh Sandhu ♡</h1>
+
+<p>
+If I had to choose one person in this whole world again and again, it would still be you.  
+You walked into my life so normally, but somehow made it feel extraordinary.  
+You make my days softer, my smile easier, and my heart calmer.  
+And yes, sometimes you’re a little annoying… but you’re my favorite kind of annoying.  
+Happy Birthday, my love. You’re not just special today — you’re my special every day.
+</p>
+
+<p>
+I’m choosing you — not just for now, not just for fun, but forever.  
+I choose you in the quiet moments, in the chaos, in every version of life.  
+And I loveee you more than you probably realize.
+</p>
+
+<button onclick="showMessage()">Tap softly 🤍</button>
+
+<div id="hidden">
+  In every lifetime, in every universe,  
+  I would still find you —  
+  and I would still kiss you first. 💋
+</div>
+
+<div class="footer">Made with love ♡</div>
+
+<!-- Hearts -->
+<div class="heart" style="left:10%;">♡</div>
+<div class="heart" style="left:30%; animation-delay:2s;">♡</div>
+<div class="heart" style="left:50%; animation-delay:4s;">♡</div>
+<div class="heart" style="left:70%; animation-delay:1s;">♡</div>
+<div class="heart" style="left:90%; animation-delay:3s;">♡</div>
+
+<audio id="voice" src="https://docs.google.com/uc?export=download&id=1mNKdbGco9_JPK-TYRTZx5AHJRw5fMh74"></audio>
+
+<script>
+function showMessage() {
+  document.getElementById("hidden").style.display = "block";
+  document.getElementById("voice").play();
+}
+</script>
+
+</body>
+</html>
